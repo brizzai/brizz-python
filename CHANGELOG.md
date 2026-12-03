@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.1.52
+
+- MCP tool calls record the client that made them, such as its `User-Agent` and declared name and version.
+
 ## 0.1.51
 
 - `OTEL_SPAN_ATTRIBUTE_COUNT_LIMIT` sets how many attributes a span keeps, for spans that need more than the default 4096.
