@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.1.54
+
+- MCP tool calls keep their session and arguments with every supported version of the MCP instrumentation.
+- A failed MCP tool call is reported once.
+- An MCP tool that returns an error result, instead of raising, is reported as failed, with the error text.
+
 ## 0.1.53
 
 - Span masking is faster, and runs in the background by default.
