@@ -1,5 +1,14 @@
 # CHANGELOG
 
+## 0.1.53
+
+- Span masking is faster, and runs in the background by default.
+- `MaskingConfig(masking_key=...)` (env `BRIZZ_MASKING_KEY`) shows masked values as short hashes, so you can tell them apart.
+- More precise PII masking of card numbers, keys, tokens and connection strings, also inside nested values.
+- Spans and events that can't be sent are logged.
+- Large batches of spans are sent in several requests.
+- Requires Python 3.11 or later. On Python 3.10, `pip` keeps installing 0.1.52.
+
 ## 0.1.52
 
 - MCP tool calls record the client that made them, such as its `User-Agent` and declared name and version.
