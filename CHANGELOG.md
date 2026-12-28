@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.1.55
+
+- MCP servers can offer an opt-in feedback tool, `report_feedback`, that the calling agent uses to report a tool that returned wrong or missing data, a request no tool could handle, or a tool that worked well. Turn it on with `mcp_feedback=True`. While it is on, the server's instructions end with one line about the tool, without changing your own instructions.
+
 ## 0.1.54
 
 - MCP tool calls keep their session and arguments with every supported version of the MCP instrumentation.
